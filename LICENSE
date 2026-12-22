@@ -1,0 +1,65 @@
+DIOL repository licensing · 仓库授权
+=====================================
+
+Copyright (c) 2026 YaoMang and the DIOL contributors
+https://github.com/YaoMang/diol-rfc
+
+Code · 代码
+-----------
+
+The project licenses its software, including the checker, verifier, tests
+and supporting configuration, under the MIT License. See LICENSES/MIT.txt.
+
+本项目的软件采用 MIT 许可，涵盖检查器、独立验证程序、测试及配套配置。
+完整条款见 LICENSES/MIT.txt。
+
+Documentation · 文档
+---------------------
+
+The project licenses its original documentation under Creative Commons
+Attribution 4.0 International (CC BY 4.0, SPDX CC-BY-4.0). This covers both
+READMEs, CONTRIBUTING.md, docs/, the proposed DIOL license text itself,
+translations, examples and diagrams. See LICENSES/CC-BY-4.0.txt or
+https://creativecommons.org/licenses/by/4.0/ for the terms.
+
+Suggested credit when sharing or adapting the documentation
+  DIOL Community Draft, YaoMang and the DIOL contributors
+  https://github.com/YaoMang/diol-rfc · CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+Indicate changes where applicable. Keep the notices required by CC BY 4.0.
+The credit above is an example. You may use any reasonable format allowed
+by the license.
+
+本项目原创文档采用知识共享署名 4.0 国际许可协议（CC BY 4.0）。
+范围涵盖中英文 README、CONTRIBUTING.md、docs/、DIOL 许可草案文本本身、
+译文、示例和图表。分享或改编文档时可参考上方署名示例，按许可保留相关
+声明并标明修改。可根据媒介和使用场景选择许可允许的合理署名方式。
+
+Experimental training metadata · 实验性训练声明
+-----------------------------------------------
+
+experimental_diol: DIOL-0.1-BY-M-0-O-0
+
+This optional declaration applies only to the original documentation above.
+If you use it for training, we invite you to list the project, revision,
+source link and declaration in your direct-source manifest. M-0 and O-0
+set no model or output requirements. This metadata grants no separate
+rights and adds no conditions to CC BY 4.0. Ignoring it has no effect on
+your rights under CC BY 4.0.
+
+这项实验性声明仅面向上述原创文档。若用这些文档训练模型，欢迎在直接来源
+清单中记录项目署名、版本、来源链接和完整声明。M-0 和 O-0 不对模型或输出
+提出要求。该声明仅供自愿试用，不提供独立授权，也不给 CC BY 4.0 增加条件。
+忽略它不影响按 CC BY 4.0 享有的权利。
+
+Other materials · 其他材料
+---------------------------
+
+Third-party material and separately marked items retain their own terms.
+LICENSES/ contains copies of the applicable licenses. The documentation
+grant does not relicense those texts. Examples of DIOL identifiers do not
+license the materials they describe.
+
+第三方材料和另有标注的内容沿用各自条款。LICENSES/ 收录适用的标准许可
+文本，文档授权不改变这些文本的许可。示例中的 DIOL 标识不为所述材料授权。
